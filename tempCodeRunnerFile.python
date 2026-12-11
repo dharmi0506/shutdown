@@ -1,0 +1,11 @@
+def check_shutdown(choice):
+    if choice == "yes":
+        print("Shutting down...")
+    elif choice == "no":
+        print("Cancelled shut down")
+    else:
+        print("Invalid input, please enter yes or no")
+
+
+option_a = input("Enter yes or no for shutting down the device: ")
+check_shutdown(option_a)
